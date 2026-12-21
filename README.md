@@ -1,7 +1,7 @@
 # Metasploitable2-Tutorial
 Metasploitable 2 – Hands-on Penetration Testing Tutorial  A beginner-friendly, hands-on cybersecurity project documenting penetration testing techniques performed on the intentionally vulnerable Metasploitable 2 virtual machine using Kali Linux and VMware.
 
-Topics Covered
+# Topics Covered
 
 Home Lab Setup using VMware
 
@@ -23,7 +23,7 @@ Linux Shell and Root Privilege Exploration
 
 Basic Linux Post-Exploitation Enumeration
 
-Tools & Technologies
+# Tools & Technologies
 
 Kali Linux
 
@@ -39,8 +39,8 @@ Meterpreter
 
 Linux Terminal
 
-Objective
+# Objective
 
 To develop practical cybersecurity skills by understanding network reconnaissance, service enumeration, vulnerability identification, exploitation, and post-exploitation techniques in an isolated virtual lab.
 
-Disclaimer: All activities documented in this repository are performed in an authorized, isolated cybersecurity lab for educational purposes only.
+# Disclaimer: All activities documented in this repository are performed in an authorized, isolated cybersecurity lab for educational purposes only.
